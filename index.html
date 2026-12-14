@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sruthika Potluri ePortfolio</title>
+<meta name="claude:search" content="A personal ePortfolio website for a computer science student, with a welcome section, five project artifacts with contextual statements, a profile with education and skills, and a reflective essay. Visitors scroll through project cards and read the essay. It looks like a bold personal site with a drawn laser beam splitting into five paths. Also called a portfolio, personal website, or student career portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1630);--ink:light-dark(#0f1b33,#e9eefb);--soft:light-dark(#4a5670,#a9b5d0);--deep:#0b2a5b;--band:light-dark(#eef3fb,#10214a);--acc:#e8392f;--line:light-dark(#d6deec,#24386a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#eef3ff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.mono{width:64px;height:64px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font:800 24px Archivo,sans-serif;color:#fff;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,6vw,56px);font-weight:800}
+.hero .sub{font-size:18px;color:#c3d1f0;margin:16px 0 22px;max-width:44ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+.chips span{border:1px solid #3b5a96;border-radius:99px;padding:5px 12px;font-size:14px;color:#dbe5fb}
+.beam{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.beam{margin-top:-8px}}
+</style>
+<header class="hero">
+<div class="wrap">
+<div>
+<div class="mono">SP</div>
+<h1>Sruthika Potluri</h1>
+<p class="sub">Computer Science student at the University of Maryland, College Park. Quantum hardware researcher, tutor, mentor, and translator of hard ideas.</p>
+<div class="chips"><span>B.S. Computer Science, expected May 2029</span><span>From Gudivada, Andhra Pradesh</span><span>Next: Caltech SURF 2027</span></div>
+</div>
+<svg class="beam" viewBox="0 0 560 360" role="img" aria-label="A laser beam enters a lens and splits into five paths, one for each portfolio artifact">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e8392f"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>
+<rect x="8" y="160" width="70" height="40" rx="6" fill="#16376f" stroke="#3b5a96"/>
+<text x="43" y="185" fill="#c3d1f0" font-size="11" text-anchor="middle" font-family="Inter">laser</text>
+<line x1="78" y1="180" x2="200" y2="180" stroke="url(#g)" stroke-width="5"/>
+<ellipse cx="215" cy="180" rx="14" ry="58" fill="#6f95d6" opacity=".55" stroke="#a9c1ee"/>
+<text x="215" y="262" fill="#c3d1f0" font-size="11" text-anchor="middle" font-family="Inter">translation</text>
+<g stroke="#e8392f" stroke-width="3" fill="none" opacity=".95">
+<path d="M229 180 L420 40"/><path d="M229 180 L420 110"/><path d="M229 180 L420 180"/><path d="M229 180 L420 250"/><path d="M229 180 L420 320"/>
+</g>
+<g fill="#e8392f"><circle cx="420" cy="40" r="6"/><circle cx="420" cy="110" r="6"/><circle cx="420" cy="180" r="6"/><circle cx="420" cy="250" r="6"/><circle cx="420" cy="320" r="6"/></g>
+<g fill="#eef3ff" font-size="14" font-family="Inter" font-weight="600">
+<text x="432" y="45">Measuring Light</text><text x="432" y="115">Green Machine</text><text x="432" y="185">Case Study</text><text x="432" y="255">Who Has My Back?</text><text x="432" y="325">SURF Resume</text>
+</g>
+</svg>
+</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;color:var(--soft)}
+nav a:hover,nav a:focus-visible{background:var(--band);color:var(--ink);outline:none}
+</style>
+<nav aria-label="Sections"><div class="wrap">
+<a href="#welcome">Welcome</a><a href="#about">Profile</a><a href="#measuring-light">Measuring Light</a><a href="#green-machine">Green Machine</a><a href="#case-study">Case Study</a><a href="#mentoring">Who Has My Back?</a><a href="#cv">Resume for Caltech SURF</a><a href="#essay">Reflective Essay</a>
+</div></nav>
+
+<style>
+.welcome{padding:64px 0}
+.welcome .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px}
+.lead{font-size:19px}
+.map{background:var(--band);border-radius:14px;padding:24px}
+.map h3{font-size:20px;margin-bottom:12px}
+.map ol{margin:0;padding-left:20px}
+.map li{margin:8px 0}
+.map li b{color:var(--acc)}
+@media(max-width:820px){.welcome .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section id="welcome" class="welcome"><div class="wrap">
+<div>
+<h2>Welcome to my translation portfolio</h2>
+<p class="lead" style="margin-top:20px">Hi, I'm Sruthika! I'm a Computer Science student at the University of Maryland, College Park, and I grew up in Gudivada, a small town in Andhra Pradesh, India. I've spent my time at UMD moving between an optics lab, a tutoring room, a residence hall where I work as a Community Advisor, and a writing classroom, and for a long time those felt like completely separate lives.</p>
+<p>Putting these pieces side by side, I realized the thread running through all of them is translation: taking something hard, technical, or locked away and making it make sense to someone who wasn't handed the key. Sometimes that someone is me, learning optics from scratch in a quantum photonics lab. Sometimes it's a reporter, a mentee, or a student back home who has never been taught how money works. My next step is Caltech's Summer Undergraduate Research Fellowship (SURF), and my long-term goal is a PhD in quantum hardware. I want to be the kind of researcher who builds the machine and can also explain it to anyone who asks!</p>
+<p>Each project below has a short statement explaining where it came from and what it shows. I'd suggest reading the reflective essay last, since it's where everything comes together!</p>
+</div>
+<aside class="map">
+<h3>How to read this portfolio</h3>
+<ol>
+<li><a href="#measuring-light"><b>Measuring Light</b></a>: photodetector characterization in the PhoQus lab</li>
+<li><a href="#green-machine"><b>Green Machine</b></a>: an animation of the lab's quantum receiver</li>
+<li><a href="#case-study"><b>Reporting the Unabomber</b></a>: a teaching case for Washington Post reporters</li>
+<li><a href="#mentoring"><b>Who Has My Back?</b></a>: research on peer mentoring in inclusive education</li>
+<li><a href="#cv"><b>Resume for Caltech SURF</b></a>: built for my practice interview</li>
+<li><a href="#essay"><b>Reflective Essay</b></a>: my answer to "Tell me about yourself"</li>
+</ol>
+</aside>
+</div></section>
+
+<style>
+.about{background:var(--band);padding:56px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.box{background:var(--bg);border-radius:14px;padding:22px}
+.box h3{font-size:18px;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:5px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--band);border-radius:6px;padding:3px 9px;font-size:13.5px;font-weight:500}
+.box .tags span{background:light-dark(#eef3fb,#16295a)}
+@media(max-width:820px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="about"><div class="wrap">
+<h2>Profile</h2>
+<div class="grid3">
+<div class="box"><h3>Education</h3><ul>
+<li>B.S. Computer Science, University of Maryland, College Park, expected May 2029</li>
+<li>Transferred into Computer Science from Computer Engineering</li>
+<li>Former IB Diploma student</li></ul></div>
+<div class="box"><h3>Courses</h3><ul>
+<li>CMSC 131, 132: Object-Oriented Programming I and II</li>
+<li>CMSC 216: Introduction to Computer Systems</li>
+<li>CMSC 250: Discrete Structures</li>
+<li>STAT 400: Applied Probability and Statistics</li>
+<li>ENEE 290, ENGL 398C, EDSP 311, HLTH 234</li></ul></div>
+<div class="box"><h3>Roles</h3><ul>
+<li>Undergraduate Research Assistant, PhoQus lab</li>
+<li>Tutor, Academic Achievement Programs (CMSC 131 and SOCY 100)</li>
+<li>Community Advisor, UMD Resident Life</li>
+<li>Peer Mentor, TerpsEXCEED</li>
+<li>Founder, Susankalp; Head of Financial Literacy, Supporting Scholars</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.art{padding:64px 0;border-bottom:1px solid var(--line)}
+.art .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:48px}
+.num{font:800 64px/1 Archivo,sans-serif;color:var(--acc)}
+.art h2{margin:10px 0 16px}
+.ctx{color:var(--soft);font-size:15px;margin-bottom:18px}
+.art h3{font-size:15px;color:var(--acc);margin:22px 0 8px}
+.art h3:first-child{margin-top:0}
+@media(max-width:820px){.art .wrap{grid-template-columns:minmax(0,1fr);gap:16px}}
+</style>
+<section id="measuring-light" class="art"><div class="wrap">
+<div><div class="num">1</div><h2>Measuring Light</h2><p class="ctx">Photodetector characterization, PhoQus lab, Prof. Saikat Guha, 2026</p>
+<div class="tags"><span>Optics</span><span>Photodetectors</span><span>Oscilloscopes</span><span>Data analysis</span><span>Laser safety</span><span>Lab research</span></div></div>
+<div>
+<h3>What it is</h3>
+<p>This artifact documents the photodetector characterization I did as an undergraduate research assistant in the Photonic Quantum Systems (PhoQus) group, led by Professor Saikat Guha, under the day-to-day supervision of Joohyung. Before a quantum photonics experiment can trust its measurements, the lab has to know exactly how its detectors behave, and my job was to find out. Using New Focus 1811 and 1611 photoreceivers and an oscilloscope, I ran optical power sweeps and analyzed each detector's responsivity, linearity, and noise floor. Along the way I completed formal laser safety training and helped source fiber coupling components by corresponding with vendors.</p>
+<h3>What it shows</h3>
+<p>What this artifact shows is how I learn in unfamiliar territory. I came into the lab as a computing student, not a physicist, so I had to build my understanding of fiber optics and photodetection while doing real work that other people depended on. I learned to design a measurement before taking it, to keep careful records so results could be checked, and to ask questions early instead of guessing. Characterization work is unglamorous, but I've come to love it, because every exciting quantum experiment rests on someone having patiently measured the basics first.</p>
+<p>This project is also where my interest in quantum hardware became concrete. Working with physical instruments taught me that hardware research is as much about patience and precision as it is about big ideas, and that is the kind of research I want to pursue in graduate school.</p>
+</div></div></section>
+
+<section id="green-machine" class="art"><div class="wrap">
+<div><div class="num">2</div><h2>Green Machine</h2><p class="ctx">Quantum photonics animation for the PhoQus website, with Yasmin, 2026</p>
+<div class="tags"><span>Quantum photonics</span><span>Mathematica</span><span>Manim</span><span>GPU programming</span><span>Science communication</span><span>Animation</span></div></div>
+<div>
+<h3>What it is</h3>
+<p>Green Machine is an animated explainer of the PhoQus group's Green Machine quantum receiver, which my labmate Yasmin and I are co-developing for the lab's website. We pitched the idea to Chaohan Cui, and we also have a longer version in mind written in the style of 3Blue1Brown, Grant Sanderson's math animation channel. My part is the technical build: I code the model in Mathematica and use GPU programming and Manim to animate and rebuild the receiver's optical circuits so a viewer can watch the system work step by step.</p>
+<h3>What it shows</h3>
+<p>This artifact shows two of my skills working together for the first time. The coding side pushed me into GPU programming, which I had never touched before, and taught me how to turn a physical system into something a computer can draw accurately. The communication side made me think about audience in a way I hadn't before: a researcher, a prospective student, and a curious stranger all need different things from the same animation. Yasmin and I constantly asked ourselves what a viewer would need to see first and what could wait.</p>
+<p>More than anything, Green Machine shows what I want my work to look like. Quantum research can feel closed off to anyone outside a handful of labs, and I believe the people doing it have a responsibility to open the door. This project is my first real attempt at doing both halves, the building and the explaining, at once.</p>
+</div></div></section>
+
+<section id="case-study" class="art"><div class="wrap">
+<div><div class="num">3</div><h2>Reporting the Unabomber</h2><p class="ctx">Teaching case study, ENGL 398C, client: The Washington Post, Fall 2026</p>
+<div class="tags"><span>Case study writing</span><span>Research</span><span>APA citation</span><span>Audience analysis</span><span>Media ethics</span></div></div>
+<div>
+<h3>What it is</h3>
+<p>I wrote this teaching case in ENGL 398C (Professional Writing), taught by Professor Taína Rodriguez Patmore, as part of my group's consultancy project for a simulated client, The Washington Post. Our group took on the case of Ted Kaczynski, and my lens was his psychological and psychiatric history. The case is written for Post editors and junior reporters. It walks them through what the public record actually says about Kaczynski's mental health, where popular accounts get it wrong, and how to report on it responsibly. It includes discussion questions for each section, an answer-path section for instructors, a terminology table, and a cycle diagram I designed showing the pattern of isolation, humiliation, and outward rage that recurs in his life.</p>
+<h3>What it shows</h3>
+<p>This artifact shows that I can research a sensitive topic carefully and write it for a specific professional audience. I had to separate court records from family testimony and from speculation, and I had to teach reporters about ethical limits like the Goldwater Rule, which warns against diagnosing someone you have never examined. Getting the case under 1,800 words meant cutting nearly a third of my first draft, which taught me to decide what a reader actually needs instead of including everything I found. I also revised it after a peer review from my classmate Clara Harney, choosing which suggestions to take and which to push back on.</p>
+<p>It might seem strange for a computer science student to include a case study about a criminal's psychology, but I chose it on purpose. It is the clearest example in this portfolio of me translating expert knowledge, in this case psychiatry and legal records, into something working professionals can use under deadline pressure.</p>
+</div></div></section>
+
+<section id="mentoring" class="art"><div class="wrap">
+<div><div class="num">4</div><h2>Who Has My Back?</h2><p class="ctx">Research presentation, EDSP 311 and TerpsEXCEED peer mentoring, Fall 2026</p>
+<div class="tags"><span>Literature review</span><span>Peer mentoring</span><span>Inclusive education</span><span>Presentation design</span></div></div>
+<div>
+<h3>What it is</h3>
+<p>"Who Has My Back? Peer Mentoring in Inclusive Postsecondary Education" is a 22-slide research presentation I created for EDSP 311, the course that accompanies my work as a peer mentor with TerpsEXCEED. TerpsEXCEED is UMD's inclusive postsecondary program for students with intellectual and developmental disabilities. My research question asked how peer mentoring affects outcomes for these students and what makes a mentor effective. The presentation includes a literature review, connections to course readings such as Szidon and Franzone (2009) and Di Maggio et al. (2019), and reflections drawn from mentoring Lily, Micheal, Nicole, Courtney, and more.</p>
+<h3>What it shows</h3>
+<p>This artifact shows that I can run a small research project in a field far from my major and connect published findings to lived experience. The literature gave me language for things I was already seeing: that mentoring works best when it is reciprocal, and that friendship and everyday activities matter as much as academic help. Studying with Lily, playing campus games with Micheal, and shopping with Courtney taught me as much as any paper, and the presentation let me put those moments next to the research instead of treating them as separate.</p>
+<p>This project changed how I think about my own role in education. I am used to being the person who explains things, but mentoring taught me that being someone's support means listening first, following their lead, and accepting that I am learning from them too.</p>
+</div></div></section>
+
+<section id="cv" class="art"><div class="wrap">
+<div><div class="num">5</div><h2>Resume for Caltech SURF</h2><p class="ctx">Practice Interview, ENGL 398C, December 2026</p>
+<div class="tags"><span>Resume writing</span><span>Interviewing</span><span>Research proposals</span><span>Optical instrumentation</span><span>Python</span><span>Mathematica</span></div></div>
+<div>
+<h3>What it is</h3>
+<p>For the Practice Interview assignment in ENGL 398C, each of us chose a real opportunity, built a resume for it, wrote five interview questions as if we were the hiring manager, and then interviewed a classmate. I chose Caltech's Summer Undergraduate Research Fellowship (SURF), a ten-week program where undergraduates work with a Caltech faculty mentor on a project they propose themselves, then write interim reports and a final technical paper and give an oral presentation. Visiting students apply with a research proposal developed with their Caltech mentor, letters of recommendation, and a transcript. Caltech is also one of the places I hope to apply to for a PhD in quantum hardware, so SURF is a real next step for me, not just a class exercise.</p>
+<p>My resume leads with research. It covers characterizing New Focus 1811 and 1611 photoreceivers in the PhoQus lab, building and aligning fiber coupling and free-space optical setups alongside graduate researchers, co-developing the Green Machine animation of the lab's quantum receiver, and researching decoherence at the Josephson junction through the Do Quantum club. After that come my tutoring and Community Advisor roles, earlier projects like a churn-prediction model that ranked first in NUS's AIYA ML program, and my work founding Susankalp and leading the financial literacy team at Supporting Scholars.</p>
+<h3>What it shows</h3>
+<p>This artifact shows that I can shape my story around what a specific program values. SURF asks fellows to propose their own project, carry it out with real independence, and explain it both in writing and out loud, so every research bullet names what I measured, built, or modeled, and I kept my tutoring and mentoring roles because they show I can explain technical work to other people. Sitting on both sides of the interview taught me that a hiring manager isn't looking for a perfect answer, but for evidence that a candidate understands why the work matters. That is exactly what my SURF proposal will need to show.</p>
+</div></div></section>
+
+<style>
+.essay{background:var(--deep);color:#e9eefb;padding:72px 0}
+.essay .inner{max-width:760px;margin:0 auto}
+.essay h2{color:#fff}
+.essay .meta{color:#a9b9dc;font-size:15px;margin:14px 0 34px}
+.essay p{font-size:17px;max-width:none}
+.essay p:first-of-type::first-letter{font:800 3.2em/0.9 Archivo,sans-serif;float:left;margin:6px 10px 0 0;color:#ff6a5c}
+</style>
+<section id="essay" class="essay"><div class="wrap"><div class="inner">
+<h2>Where and When I Enter</h2>
+<p class="meta">Reflective Essay · Sruthika Potluri · ENGL 398C, Section 1507 · Professor Taína Rodriguez Patmore · December 14, 2026</p>
+<p>When someone asks me to tell them about myself, my instinct has always been to list things: the lab, the tutoring, the Community Advisor job, the organizations I worked with back home. For most of my time at Maryland, those things felt like separate tabs open in my brain, each one competing for attention. Building this portfolio forced me to close the tabs and look at everything at once, and what I found surprised me. Almost every piece of work I'm proud of is an act of translation, of taking knowledge that sits behind some kind of wall and carrying it to someone on the other side. Shirley Wilson Logan asks us to think about where and when we enter academic and professional spaces, and Cecilia Shelton describes how her material positions give her "a unique standpoint and consciousness." When I sat with those ideas, I realized that my habit of translation didn't come from nowhere. It comes from where I started.</p>
+<p>I grew up in Gudivada, a small town in Andhra Pradesh, in a house with two doctors for parents. That is a real privilege, and I want to name it honestly. My parents could explain science to me at the dinner table, and they could afford to send me to an IB school where I was taught to ask why and was given the tools to find out. Many kids in my own town were not. When I led the financial literacy team at Supporting Scholars and trained more than a thousand government-school students on saving, budgeting, and investing, I saw that gap up close. The students I taught were every bit as sharp as my classmates, but no one had ever explained to them how interest works or why saving matters. The same was true when I founded Susankalp to run women's health awareness sessions and sanitary pad drives in government schools, where the barrier wasn't intelligence or effort but access and silence. Those experiences gave me my first core value, which is that knowledge only matters if it reaches people, and that the people who have it have a responsibility to share it.</p>
+<p>Coming to Maryland changed where I stood. In India I was often the person with the advantages, but in a quantum photonics lab I was a computing student who had never characterized a photodetector, surrounded by graduate students who spoke fluent optics. Quantum hardware is still a field where women, and especially women from small towns like mine, are rare, and I felt that in the first few weeks. I was on the other side of the wall for once. The photodetector characterization work in this portfolio is the record of me climbing over it. I learned by asking a lot of questions, measuring carefully, and trusting that the basics were worth getting right. That experience is also why I care so much about Green Machine. I know exactly what it feels like to stare at a quantum optics diagram and understand nothing, so when Yasmin and I animate the lab's quantum receiver, I'm building the explainer I wish I had been handed on my first day.</p>
+<p>My second value is care, and I learned most of what I know about it outside of computer science. As an AAP tutor and a Community Advisor, and especially as a TerpsEXCEED peer mentor, I've learned that helping someone isn't the same as explaining at them. My "Who Has My Back?" presentation started as a literature review, but the most important lesson came from the time I spent with my mentees, studying with Lily, playing campus games with Micheal, and hanging out with Courtney. The research said that the best mentoring relationships are reciprocal, and I lived that. I came in thinking I was there to support them, and I left realizing how much they had taught me about patience and about meeting people where they actually are, not where I assume they are.</p>
+<p>The Unabomber case study looks like the odd one out in this portfolio, but it ties these two values together. Writing for Washington Post reporters meant translating psychiatric records and court documents into guidance that working journalists could use on deadline, and it also meant caring about the people affected by careless reporting. Learning about the Goldwater Rule and the difference between a court record and family testimony made me think hard about responsibility. When you are the one who understands the expert material, the way you explain it shapes what everyone else believes. I think that applies just as much to physics as it does to journalism.</p>
+<p>Looking at all five artifacts together, I can finally see my standpoint clearly. I am someone who has been on both sides of the wall, sometimes the person with access and sometimes the person locked out, and that has made me unwilling to treat knowledge as something to keep for myself. My curiosity pulls me toward the hardest, most technical problems I can find, but my history pushes me to make sure those problems don't stay locked inside a few labs. Even my decision to move from Computer Engineering to Computer Science came from that same place. I wanted the flexibility to work on both the machine and the way people understand it.</p>
+<p>That is why I chose Caltech's Summer Undergraduate Research Fellowship (SURF) for my practice interview, and why my resume for it is the last artifact in this portfolio. SURF asks undergraduates to work with a faculty mentor on a project they propose themselves, then report on it in writing and present it out loud, which is almost exactly the shape of everything in this portfolio. From SURF I hope to gain what I can't get yet at Maryland: ten weeks of focused experimental work at one of the places I most want to do my PhD in quantum hardware, guidance from a mentor who has spent a career on these problems, and the experience of carrying a project from proposal to technical paper on my own. In return, I would bring the habits this portfolio shows: careful measurement from my photodetector work, the ability to learn a field from zero, and a real commitment to explaining my work to people outside it, which SURF's reports and final presentation will put to use. I would also bring my experience as a tutor and mentor, because every lab has a new student on their first day who feels the way I did, and I want to be the person who makes that day easier for them.</p>
+<p>So if someone asks me to tell them about myself now, I don't think I'll start with a list. I'll say that I'm a computer scientist from Gudivada who loves hard problems, and who believes that understanding something is only half the job, because the other half is making sure someone else gets to understand it too. Every artifact here is a version of that belief, and I'm excited to keep carrying it into the lab, the classroom, and whatever comes after!</p>
+</div></div></section>
+
+<style>
+footer{padding:28px 0;color:var(--soft);font-size:14px}
+</style>
+<footer><div class="wrap">Sruthika Potluri · University of Maryland, College Park · ENGL 398C ePortfolio, Fall 2026</div></footer>
+</body>
+</html>
